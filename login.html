@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071d49">
+  <title>Login — Geoportal PBB Kecamatan Gambir</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+  <header class="site-header login-header">
+    <a class="brand" href="index.html">
+      <span class="brand-seal" aria-hidden="true"><svg viewBox="0 0 48 56"><path d="M24 2 43 8v17c0 13-8 22-19 28C13 47 5 38 5 25V8L24 2Z" fill="#fff" stroke="#d8a93b" stroke-width="2"/><path d="M24 7 38 12v13c0 10-5.8 17.2-14 22-8.2-4.8-14-12-14-22V12L24 7Z" fill="#0d3975"/><path d="M24 13v25M17 38h14M19 34h10" stroke="#fff" stroke-width="1.7"/></svg><small>DKI JAKARTA</small></span>
+      <span class="brand-divider"></span><span class="brand-name">GEOPORTAL PBB <strong>KECAMATAN GAMBIR</strong></span>
+    </a>
+    <a class="back-home" href="index.html">← Kembali ke beranda</a>
+  </header>
+  <main class="login-main">
+    <div class="login-decoration">
+      <div class="login-orbit orbit-one"></div><div class="login-orbit orbit-two"></div>
+      <div class="login-map-symbol">⌖</div>
+      <div class="login-decoration-copy"><span>GEOSPATIAL INFORMATION SYSTEM</span><h1>Selamat datang<br>di Geoportal PBB<br><em>Kecamatan Gambir.</em></h1><p>Akses informasi objek pajak berbasis lokasi melalui satu portal informasi geospasial.</p></div>
+      <div class="login-project">NAYA GROUP GAMBIR X MENTENG PROJECT</div>
+    </div>
+    <section class="login-panel">
+      <div class="login-card">
+        <div class="login-card-icon">↪</div>
+        <div class="section-kicker">AKSES PENGGUNA</div>
+        <h2>Masuk ke Geoportal</h2>
+        <p class="login-intro">Silakan masuk menggunakan akun yang telah terdaftar.</p>
+        <form id="loginForm">
+          <label for="identity">Email atau username</label>
+          <input id="identity" name="identity" type="text" autocomplete="username" placeholder="Masukkan email atau username" required>
+          <label for="password">Password</label>
+          <div class="password-wrap"><input id="password" name="password" type="password" autocomplete="current-password" placeholder="Masukkan password" required><button type="button" id="togglePassword" aria-label="Tampilkan password">◉</button></div>
+          <button class="primary-button login-submit" type="submit">LOGIN <span>→</span></button>
+          <p class="login-message" id="loginMessage" role="status">Form ini adalah tampilan awal. Autentikasi akan dihubungkan ke Cloudflare Worker dan D1 pada tahap berikutnya.</p>
+        </form>
+        <div class="secure-note"><span>▣</span> Halaman ini disiapkan untuk akses pengguna terautentikasi.</div>
+        <a class="login-home-link" href="index.html">Kembali ke halaman utama</a>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
